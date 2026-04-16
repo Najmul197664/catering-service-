@@ -1,0 +1,22 @@
+
+
+
+
+.banner-full{
+  background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),url(img/banner\ photo.avif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  min-height: 400px;
+
+}
+
+.banner-content{
+  height: 100%;
+  background-color: rgba(0,0,0,0.4);
+}
+
+.card{
+  background-color: silver;
+}
